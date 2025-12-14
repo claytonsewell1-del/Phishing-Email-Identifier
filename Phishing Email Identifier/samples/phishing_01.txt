@@ -1,0 +1,15 @@
+From: Coinbase Support <support@coinbase-extension.com>
+Subject: Action Required – Secure Your Coinbase Wallet
+
+Dear User,
+
+We detected an issue with your Coinbase Wallet browser extension.
+To prevent loss of access, you must verify your wallet immediately.
+
+Verification page:
+https://coinbaseextenson[.]gitbook[.]io/us/
+
+Failure to act may result in temporary suspension.
+
+Coinbase Security Team
+
